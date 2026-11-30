@@ -2,8 +2,8 @@ import sys
 
 
 def main():
-    name = sys.argv[1] if len(sys.argv) > 1 else "world"
-    print(f"Hello, {name}!")
+    arg = sys.argv[1].strip() if len(sys.argv) > 1 else ""
+    print(f"Hello, {arg or 'world'}!")
 
 
 if __name__ == "__main__":
